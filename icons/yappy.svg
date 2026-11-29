@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Yappy Board">
+<title>Yappy</title>
+<g stroke="#2b2a27" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M17 19C9 18 3.5 26 4.5 37C5 43 10.5 45 13.5 40L18.5 28Z" fill="#a8693a"/>
+<path d="M47 19C55 18 60.5 26 59.5 37C59 43 53.5 45 50.5 40L45.5 28Z" fill="#a8693a"/>
+<path d="M32 13C44 13 51 21 51 32V37C51 49 43 57 32 57C21 57 13 49 13 37V32C13 21 20 13 32 13Z" fill="#e9b872"/>
+<path d="M15.5 28C15 21 17 16.5 20.5 13.5L17.5 8.5L24.5 10.5L26 4L31.5 9.5L36.5 3.5L38.5 10L45 7L43.5 13.5C47.5 16.5 49 21.5 48.5 28C45.5 24 42 25.5 39.5 22.5C37 26 32.5 24 31 22C28.5 25.5 24.5 23.5 23 25C20.5 24 18 25.5 15.5 28Z" fill="#e9b872"/>
+<path d="M22 46C22 40 26.5 37.5 32 37.5C37.5 37.5 42 40 42 46C42 51.5 37.5 55 32 55C26.5 55 22 51.5 22 46Z" fill="#fbe8c8" stroke-width="2.4"/>
+</g>
+<circle cx="55.2" cy="31" r="3.6" fill="#d64040"/>
+<circle cx="24" cy="31.5" r="3.3" fill="#2b2a27"/>
+<circle cx="40" cy="31.5" r="3.3" fill="#2b2a27"/>
+<path d="M28 41.2C28 39.6 36 39.6 36 41.2C36 43.2 33.6 45 32 45C30.4 45 28 43.2 28 41.2Z" fill="#2b2a27"/>
+</svg>
